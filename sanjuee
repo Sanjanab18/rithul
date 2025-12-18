@@ -106,6 +106,7 @@
 
     <section id="home" class="hero">
         <h1>Building Digital Experiences</h1>
+        <p> this is my new paragraph</p>
         <p>A clean, modern approach to web development and design.</p>
         <a href="#services" class="btn">Explore My Work</a>
     </section>

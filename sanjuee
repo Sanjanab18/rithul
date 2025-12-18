@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Professional Landing Page</title>
+    <style>
+        /* CSS STYLES */
+        :root {
+            --primary: #2563eb;
+            --dark: #1e293b;
+            --light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        header {
+            background: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+        }
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+            color: white;
+            padding: 0 20px;
+        }
+
+        .btn {
+            background: white;
+            color: var(--primary);
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--dark);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo"><strong>MYBRAND</strong></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Building Digital Experiences</h1>
+        <p>A clean, modern approach to web development and design.</p>
+        <a href="#services" class="btn">Explore My Work</a>
+    </section>
+
+    <main class="container">
+        <section id="services">
+            <h2 style="text-align: center; margin-bottom: 40px;">Our Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Web Design</h3>
+                    <p>Creating visually stunning and user-friendly interfaces tailored to your brand identity.</p>
+                </div>
+                <div class="card">
+                    <h3>Development</h3>
+                    <p>Building fast, responsive, and secure websites using the latest modern technologies.</p>
+                </div>
+                <div class="card">
+                    <h3>SEO Optimization</h3>
+                    <p>Ensuring your website ranks high on search engines to reach your target audience.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 MyBrand. All rights reserved.</p>
+        <button id="colorBtn" style="padding: 5px 10px; cursor: pointer;">Change Theme</button>
+    </footer>
+
+    <script>
+        // JAVASCRIPT FOR INTERACTIVITY
+        const btn = document.getElementById('colorBtn');
+        btn.addEventListener('click', () => {
+            const colors = ['#2563eb', '#10b981', '#ef4444', '#f59e0b'];
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.querySelector('.hero').style.background = randomColor;
+        });
+    </script>
+
+</body>
+</html>
